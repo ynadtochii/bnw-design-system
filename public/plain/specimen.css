@@ -1,0 +1,390 @@
+/* Specimen showcase layout (page-specific, optional for consumers) */
+
+.frame {
+  width: min(100% - var(--gutter) * 2, 1104px);
+  margin-inline: auto;
+}
+
+.masthead {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--canvas);
+  border-bottom: 1px solid var(--line);
+}
+
+.masthead-inner,
+.wordmark,
+.masthead-nav,
+.section-heading,
+.footer {
+  display: flex;
+  align-items: center;
+}
+
+.masthead-inner,
+.section-heading,
+.footer {
+  justify-content: space-between;
+}
+
+.masthead-inner {
+  min-height: 64px;
+  gap: 16px;
+}
+
+.wordmark {
+  gap: 10px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.masthead-nav {
+  gap: 4px;
+}
+
+.masthead-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 10px;
+  border-radius: var(--radius);
+  font-size: 0.875rem;
+  color: var(--muted);
+  text-decoration: none;
+  transition: background-color 140ms var(--ease-out), color 140ms var(--ease-out);
+}
+
+.masthead-nav a:hover {
+  color: var(--ink);
+  background: var(--surface);
+}
+
+.theme[aria-pressed="true"] {
+  background: var(--surface);
+}
+
+/* Intro & section headings */
+
+.intro {
+  padding-block: 66px 54px;
+}
+
+h1 {
+  font-size: clamp(3.15rem, 8vw, 6rem);
+  line-height: 1.02;
+  font-weight: 680;
+  letter-spacing: -0.04em;
+}
+
+.intro p {
+  max-width: 52ch;
+  margin-top: 18px;
+  font-size: clamp(1rem, 2vw, 1.2rem);
+}
+
+.intro p,
+.section-heading p,
+.guidance,
+.footer {
+  color: var(--muted);
+}
+
+h2 {
+  font-size: 1.35rem;
+  letter-spacing: -0.025em;
+  font-weight: 650;
+}
+
+h3 {
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+.section-heading {
+  gap: 8px 20px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.section-heading p,
+.guidance {
+  font-size: 0.875rem;
+}
+
+.section-block {
+  padding-block: 48px 0;
+  scroll-margin-top: 80px;
+}
+
+.section-block:last-of-type {
+  padding-bottom: 56px;
+}
+
+.foundation {
+  scroll-margin-top: 80px;
+}
+
+/* Palette */
+
+.swatches {
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  border: 1px solid var(--line);
+}
+
+.swatches > li + li {
+  border-left: 1px solid var(--line);
+}
+
+.swatch {
+  height: clamp(48px, 7vw, 86px);
+  border-bottom: 1px solid var(--line);
+}
+
+.canvas {
+  background: var(--canvas);
+}
+
+.surface {
+  background: var(--surface);
+}
+
+.line {
+  background: var(--line);
+}
+
+.muted {
+  background: var(--muted);
+}
+
+.ink {
+  background: var(--ink);
+}
+
+.swatch-label {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2px 12px;
+  padding: 10px 14px;
+  font-size: 0.8125rem;
+}
+
+.token-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-top: 0;
+  background: var(--surface);
+  font-size: 0.8125rem;
+}
+
+.token-strip span {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+/* Specimen grid */
+
+.component-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.specimen {
+  min-width: 0;
+  padding: 24px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.specimen-wide {
+  grid-column: 1 / -1;
+}
+
+.guidance {
+  margin: 4px 0 18px;
+}
+
+.chip-section,
+.skeleton-group {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.skeleton-group {
+  display: grid;
+  gap: 10px;
+}
+
+/* Type & spacing scales */
+
+.type-scale {
+  list-style: none;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+
+.type-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 4px 16px;
+  padding-block: 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.type-spec {
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+.type-display {
+  font-size: 2rem;
+  font-weight: 680;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+}
+
+.type-h2 {
+  font-size: 1.35rem;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+}
+
+.type-h3 {
+  font-size: 1rem;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+.type-body {
+  font-size: 0.9375rem;
+  line-height: 1.55;
+}
+
+.type-caption {
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+.type-mono {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.scale-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.scale-row {
+  display: grid;
+  grid-template-columns: 52px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.8125rem;
+}
+
+.scale-bar {
+  height: 10px;
+  background: var(--ink);
+  border-radius: 2px;
+}
+
+.radii-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.radius-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--control-line);
+  background: var(--surface);
+  font-size: 0.8125rem;
+}
+
+.radius-chip.r-control {
+  border-radius: var(--radius);
+}
+
+.radius-chip.r-card {
+  border-radius: var(--radius-card);
+}
+
+.radius-chip.r-pill {
+  border-radius: 999px;
+}
+
+/* Footer */
+
+.footer {
+  gap: 8px 20px;
+  flex-wrap: wrap;
+  padding-block: 16px 24px;
+  border-top: 1px solid var(--line);
+  font-size: 0.8125rem;
+}
+
+.footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+@media (max-width: 780px) {
+  .masthead-nav {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .intro {
+    padding-block: 48px 40px;
+  }
+  .swatches {
+    grid-template-columns: 1fr;
+  }
+  .swatches > li {
+    display: grid;
+    grid-template-columns: 52px 1fr;
+  }
+  .swatches > li + li {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+  .swatch {
+    height: auto;
+    border: 0;
+    border-right: 1px solid var(--line);
+  }
+  .component-grid {
+    grid-template-columns: 1fr;
+  }
+  .specimen {
+    padding: 20px;
+  }
+  .type-row {
+    grid-template-columns: 1fr;
+  }
+}

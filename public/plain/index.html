@@ -1,0 +1,949 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Monochrome Design System · vercel-ds</title>
+    <link rel="stylesheet" href="./tokens.css" />
+    <link rel="stylesheet" href="./components.css" />
+    <link rel="stylesheet" href="./specimen.css" />
+    <script src="./specimen.js" defer></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="frame masthead-inner">
+        <div class="wordmark">
+          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+            <rect
+              x="1.5"
+              y="1.5"
+              width="17"
+              height="17"
+              rx="3"
+              fill="none"
+              stroke="currentColor"
+            />
+            <path
+              d="M10 2h5.5A2.5 2.5 0 0 1 18 4.5v11a2.5 2.5 0 0 1-2.5 2.5H10Z"
+              fill="currentColor"
+            />
+          </svg>
+          <span>Monochrome DS</span>
+        </div>
+        <nav class="masthead-nav" aria-label="Design system sections">
+          <a href="#palette-title">Foundations</a>
+          <a href="#controls-title">Controls</a>
+          <a href="#feedback-title">Feedback</a>
+          <a href="#patterns-title">Patterns</a>
+        </nav>
+        <button
+          class="button outline theme"
+          id="theme"
+          type="button"
+          aria-pressed="false"
+        >
+          Dark mode
+        </button>
+      </div>
+    </header>
+
+    <main class="frame">
+      <div class="intro">
+        <h1>Black &amp; white.</h1>
+        <p>
+          A reusable monochrome design system. Use contrast to show what
+          matters, and words and shapes to show what changed.
+        </p>
+      </div>
+
+      <section class="foundation" aria-labelledby="palette-title">
+        <div class="section-heading">
+          <h2 id="palette-title">Palette</h2>
+          <p>One scale. Five roles. No accent hue.</p>
+        </div>
+        <ul class="swatches">
+          <li>
+            <div class="swatch canvas" aria-hidden="true"></div>
+            <div class="swatch-label">
+              <strong>Canvas</strong><code data-token="canvas">#FFFFFF</code>
+            </div>
+          </li>
+          <li>
+            <div class="swatch surface" aria-hidden="true"></div>
+            <div class="swatch-label">
+              <strong>Surface</strong><code data-token="surface">#F5F5F5</code>
+            </div>
+          </li>
+          <li>
+            <div class="swatch line" aria-hidden="true"></div>
+            <div class="swatch-label">
+              <strong>Border</strong><code data-token="line">#E5E5E5</code>
+            </div>
+          </li>
+          <li>
+            <div class="swatch muted" aria-hidden="true"></div>
+            <div class="swatch-label">
+              <strong>Muted text</strong><code data-token="muted">#595959</code>
+            </div>
+          </li>
+          <li>
+            <div class="swatch ink" aria-hidden="true"></div>
+            <div class="swatch-label">
+              <strong>Ink / Accent</strong><code data-token="ink">#000000</code>
+            </div>
+          </li>
+        </ul>
+        <div class="token-strip" aria-label="Additional tokens">
+          <span>
+            <strong>Control border</strong>
+            <code data-token="control-line">#828282</code>
+          </span>
+          <span>
+            <strong>Primary hover</strong>
+            <code data-token="ink-hover">#292929</code>
+          </span>
+          <span>
+            <strong>Control radius</strong>
+            <code data-token="radius">6px</code>
+          </span>
+          <span>
+            <strong>Card radius</strong>
+            <code data-token="radius-card">8px</code>
+          </span>
+        </div>
+      </section>
+
+      <section class="section-block" aria-labelledby="foundations-title">
+        <div class="section-heading">
+          <h2 id="foundations-title">Typography &amp; scale</h2>
+          <p>System sans for copy. Monospace with tabular figures for data.</p>
+        </div>
+        <div class="component-grid">
+          <section class="specimen" aria-labelledby="type-title">
+            <h3 id="type-title">Type scale</h3>
+            <p class="guidance">
+              Keep line lengths readable and tighten tracking only on large
+              headings.
+            </p>
+            <ul class="type-scale">
+              <li class="type-row">
+                <span class="type-display">Display title</span>
+                <code class="type-spec">32px / 680 / -0.035em</code>
+              </li>
+              <li class="type-row">
+                <span class="type-h2">Section heading</span>
+                <code class="type-spec">21.6px / 650 / -0.025em</code>
+              </li>
+              <li class="type-row">
+                <span class="type-h3">Component title</span>
+                <code class="type-spec">16px / 650 / 0</code>
+              </li>
+              <li class="type-row">
+                <span class="type-body">Body copy stays short and direct.</span>
+                <code class="type-spec">15px / 400 / 1.55</code>
+              </li>
+              <li class="type-row">
+                <span class="type-caption">Secondary help and metadata.</span>
+                <code class="type-spec">13px / 400 / muted</code>
+              </li>
+              <li class="type-row">
+                <span class="type-mono">99.98% uptime · 12 of 40 seats</span>
+                <code class="type-spec">14px / mono / tabular</code>
+              </li>
+            </ul>
+          </section>
+
+          <section class="specimen" aria-labelledby="spacing-title">
+            <h3 id="spacing-title">Spacing &amp; radii</h3>
+            <p class="guidance">
+              Use a small set of steps. Keep hairlines at 1px everywhere.
+            </p>
+            <ul class="scale-list">
+              <li class="scale-row">
+                <code>4px</code>
+                <div class="scale-bar" style="width: 8px" aria-hidden="true"></div>
+                <span class="meta-text">Tight gap</span>
+              </li>
+              <li class="scale-row">
+                <code>8px</code>
+                <div class="scale-bar" style="width: 16px" aria-hidden="true"></div>
+                <span class="meta-text">Control gap</span>
+              </li>
+              <li class="scale-row">
+                <code>12px</code>
+                <div class="scale-bar" style="width: 24px" aria-hidden="true"></div>
+                <span class="meta-text">Row padding</span>
+              </li>
+              <li class="scale-row">
+                <code>16px</code>
+                <div class="scale-bar" style="width: 32px" aria-hidden="true"></div>
+                <span class="meta-text">Group gap</span>
+              </li>
+              <li class="scale-row">
+                <code>24px</code>
+                <div class="scale-bar" style="width: 48px" aria-hidden="true"></div>
+                <span class="meta-text">Cell padding</span>
+              </li>
+              <li class="scale-row">
+                <code>48px</code>
+                <div class="scale-bar" style="width: 96px" aria-hidden="true"></div>
+                <span class="meta-text">Section break</span>
+              </li>
+            </ul>
+            <div class="radii-row">
+              <span class="radius-chip r-control">Control <code>6px</code></span>
+              <span class="radius-chip r-card">Surface <code>8px</code></span>
+              <span class="radius-chip r-pill">Badge <code>999px</code></span>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="section-block" aria-labelledby="controls-title">
+        <div class="section-heading">
+          <h2 id="controls-title">Controls</h2>
+          <p>
+            Every interactive control keeps a 44px tap area and a clear focus
+            ring.
+          </p>
+        </div>
+        <div class="component-grid">
+          <section class="specimen" aria-labelledby="field-title">
+            <h3 id="field-title">Text field &amp; buttons</h3>
+            <p class="guidance">
+              Keep labels visible. Use solid buttons for the main action,
+              outlines for secondary actions, and underlined links for
+              navigation.
+            </p>
+            <form id="example-form" novalidate>
+              <label for="example-email">Email address</label>
+              <input
+                id="example-email"
+                type="email"
+                placeholder="you@example.com"
+                autocomplete="off"
+                required
+                aria-describedby="field-message"
+              />
+              <p id="field-message" class="field-message" aria-live="polite">
+                Example only. Nothing is submitted.
+              </p>
+              <div class="actions">
+                <button class="button primary" type="submit">
+                  Save example
+                </button>
+                <button class="button outline" type="reset">Reset</button>
+                <a class="button ghost" href="#status-title"
+                  >View states
+                  <svg aria-hidden="true" viewBox="0 0 16 16">
+                    <path d="M8 3v10m-4-4 4 4 4-4" /></svg
+                ></a>
+                <button
+                  class="button outline icon-only"
+                  type="button"
+                  id="copy-email-btn"
+                  aria-label="Copy example email"
+                  title="Copy example email"
+                >
+                  <svg aria-hidden="true" viewBox="0 0 16 16">
+                    <rect x="5.5" y="5.5" width="8" height="8" rx="1.5" />
+                    <path d="M10.5 5.5V4A1.5 1.5 0 0 0 9 2.5H4A1.5 1.5 0 0 0 2.5 4v5A1.5 1.5 0 0 0 4 10.5h1.5" />
+                  </svg>
+                </button>
+              </div>
+              <button class="button outline" type="button" disabled>
+                Unavailable
+              </button>
+            </form>
+          </section>
+
+          <section class="specimen" aria-labelledby="select-title">
+            <h3 id="select-title">Search, select &amp; note</h3>
+            <p class="guidance">
+              Use native controls with a single hairline border and explicit
+              limits.
+            </p>
+            <div class="field-stack">
+              <div>
+                <label for="item-search">Search items</label>
+                <div class="search-wrap">
+                  <svg
+                    class="search-icon"
+                    aria-hidden="true"
+                    viewBox="0 0 16 16"
+                  >
+                    <circle cx="7" cy="7" r="4.5" />
+                    <path d="m10.5 10.5 3 3" />
+                  </svg>
+                  <input
+                    id="item-search"
+                    type="search"
+                    placeholder="Filter by name or region"
+                    autocomplete="off"
+                  />
+                  <button
+                    class="search-clear"
+                    id="item-search-clear"
+                    type="button"
+                    aria-label="Clear search"
+                    hidden
+                  >
+                    <svg aria-hidden="true" viewBox="0 0 16 16">
+                      <path d="m4.5 4.5 7 7m0-7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div>
+                <label for="region-select">Deployment region</label>
+                <div class="select-wrap">
+                  <select id="region-select">
+                    <option value="eu-central">Europe (Frankfurt)</option>
+                    <option value="us-east">US East (Virginia)</option>
+                    <option value="us-west">US West (Oregon)</option>
+                    <option value="ap-east">Asia Pacific (Tokyo)</option>
+                  </select>
+                  <svg aria-hidden="true" viewBox="0 0 16 16">
+                    <path d="m4.5 6.5 3.5 3.5 3.5-3.5" />
+                  </svg>
+                </div>
+              </div>
+
+              <div>
+                <div class="field-header">
+                  <label for="release-note">Release note</label>
+                  <code id="note-counter" class="tabular">0 / 160</code>
+                </div>
+                <textarea
+                  id="release-note"
+                  maxlength="160"
+                  placeholder="Describe what changed in this build."
+                ></textarea>
+              </div>
+            </div>
+          </section>
+
+          <section class="specimen" aria-labelledby="selection-title">
+            <h3 id="selection-title">Checkboxes, radios &amp; switches</h3>
+            <p class="guidance">
+              Fill checked controls with solid ink so state is unmistakable
+              without color.
+            </p>
+            <fieldset class="control-group">
+              <legend>Build checks</legend>
+              <div class="choice-list">
+                <label class="choice">
+                  <input type="checkbox" checked />
+                  <span>Run type check before deploy</span>
+                </label>
+                <label class="choice">
+                  <input type="checkbox" checked />
+                  <span>Generate preview URL</span>
+                </label>
+                <label class="choice">
+                  <input type="checkbox" />
+                  <span>Upload source maps</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="control-group">
+              <legend>Release mode</legend>
+              <div class="choice-list">
+                <label class="choice">
+                  <input type="radio" name="release-mode" checked />
+                  <span>Manual approval before production</span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="release-mode" />
+                  <span>Auto-promote when checks pass</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="control-group">
+              <div class="switch-row">
+                <span id="switch-cache-label">Reuse build cache</span>
+                <button
+                  class="switch"
+                  type="button"
+                  role="switch"
+                  aria-checked="true"
+                  aria-labelledby="switch-cache-label"
+                ></button>
+              </div>
+              <div class="switch-row">
+                <span id="switch-lock-label">Protect production branch</span>
+                <button
+                  class="switch"
+                  type="button"
+                  role="switch"
+                  aria-checked="false"
+                  aria-labelledby="switch-lock-label"
+                ></button>
+              </div>
+            </div>
+          </section>
+
+          <section class="specimen" aria-labelledby="status-title">
+            <h3 id="status-title" tabindex="-1">Status &amp; filter chips</h3>
+            <p class="guidance">
+              Pair a plain-text label with a distinct icon. Invert to solid ink
+              only for active filters or urgent states.
+            </p>
+            <ul class="status-list">
+              <li class="badge">
+                <svg aria-hidden="true" viewBox="0 0 16 16">
+                  <path d="m3.5 8 3 3L12.5 5" /></svg
+                >Ready
+              </li>
+              <li class="badge">
+                <svg aria-hidden="true" viewBox="0 0 16 16">
+                  <circle cx="8" cy="8" r="5.5" />
+                  <path d="M8 5v3l2 1" /></svg
+                >Pending
+              </li>
+              <li class="badge attention">
+                <svg aria-hidden="true" viewBox="0 0 16 16">
+                  <path d="M8 2.5 14 13H2L8 2.5Zm0 4v2.5m0 1.75v.25" /></svg
+                >Needs review
+              </li>
+              <li class="badge subtle">
+                <svg aria-hidden="true" viewBox="0 0 16 16">
+                  <path d="M4 8h8" /></svg
+                >Archived
+              </li>
+            </ul>
+
+            <div class="chip-section">
+              <p class="field-label">Interactive filter chips</p>
+              <div class="chip-list" id="filter-chips">
+                <button class="chip" type="button" aria-pressed="true">
+                  Production
+                </button>
+                <button class="chip" type="button" aria-pressed="true">
+                  Healthy
+                </button>
+                <button class="chip" type="button" aria-pressed="false">
+                  Preview
+                </button>
+                <button class="chip" type="button" aria-pressed="false">
+                  Pinned
+                </button>
+              </div>
+              <p class="help-text tabular" id="chip-summary" aria-live="polite">
+                2 active filters selected.
+              </p>
+            </div>
+          </section>
+
+          <section class="specimen" aria-labelledby="tabs-title">
+            <h3 id="tabs-title">Tabs</h3>
+            <p class="guidance">
+              Use a 2px ink underline for the active tab. Arrow keys move
+              between tabs.
+            </p>
+            <div class="tablist" role="tablist" aria-label="Deployment views">
+              <button
+                class="tab"
+                role="tab"
+                id="tab-overview"
+                aria-selected="true"
+                aria-controls="panel-overview"
+              >
+                Overview
+              </button>
+              <button
+                class="tab"
+                role="tab"
+                id="tab-checks"
+                aria-selected="false"
+                aria-controls="panel-checks"
+                tabindex="-1"
+              >
+                Checks
+              </button>
+              <button
+                class="tab"
+                role="tab"
+                id="tab-logs"
+                aria-selected="false"
+                aria-controls="panel-logs"
+                tabindex="-1"
+              >
+                Build logs
+              </button>
+            </div>
+            <div
+              class="tabpanel"
+              role="tabpanel"
+              id="panel-overview"
+              aria-labelledby="tab-overview"
+            >
+              <p>
+                <strong>web-app · Production</strong>
+              </p>
+              <p class="help-text">
+                Deployed to Europe (Frankfurt) 4 minutes ago. Static example
+                data.
+              </p>
+            </div>
+            <div
+              class="tabpanel"
+              role="tabpanel"
+              id="panel-checks"
+              aria-labelledby="tab-checks"
+              hidden
+            >
+              <p><strong>3 of 3 checks passed</strong></p>
+              <ul>
+                <li>TypeScript build completed in 11s.</li>
+                <li>Unit tests passed with 0 failures.</li>
+                <li>Accessibility lint reported no errors.</li>
+              </ul>
+            </div>
+            <div
+              class="tabpanel"
+              role="tabpanel"
+              id="panel-logs"
+              aria-labelledby="tab-logs"
+              hidden
+            >
+              <p><strong>Clean build output</strong></p>
+              <p class="help-text">
+                No warnings recorded during bundling or asset compression.
+              </p>
+            </div>
+          </section>
+
+          <section class="specimen" aria-labelledby="progress-title">
+            <h3 id="progress-title">Progress &amp; loading</h3>
+            <p class="guidance">
+              Show real counts in tabular mono. Keep loading placeholders quiet.
+            </p>
+            <div>
+              <div class="progress-header">
+                <strong>Monthly usage</strong>
+                <code id="progress-label" class="tabular">12 / 40 used</code>
+              </div>
+              <div
+                class="progress-track"
+                role="progressbar"
+                id="usage-progress"
+                aria-label="Monthly usage"
+                aria-valuemin="0"
+                aria-valuemax="40"
+                aria-valuenow="12"
+              >
+                <div
+                  class="progress-fill"
+                  id="usage-progress-fill"
+                  style="width: 30%"
+                ></div>
+              </div>
+              <div class="actions">
+                <button
+                  class="button outline sm"
+                  type="button"
+                  id="progress-dec"
+                >
+                  -4 units
+                </button>
+                <button
+                  class="button outline sm"
+                  type="button"
+                  id="progress-inc"
+                >
+                  +4 units
+                </button>
+              </div>
+            </div>
+
+            <div class="skeleton-group" aria-label="Loading placeholder example">
+              <div class="skeleton-card" aria-hidden="true">
+                <div class="skeleton-lines">
+                  <div class="skeleton-bar short"></div>
+                  <div class="skeleton-bar long"></div>
+                </div>
+                <div class="skeleton-pill"></div>
+              </div>
+              <p class="help-text">
+                Skeleton rows use the border token with a gentle opacity pulse.
+              </p>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="section-block" aria-labelledby="feedback-title">
+        <div class="section-heading">
+          <h2 id="feedback-title">Feedback &amp; overlays</h2>
+          <p>Communicate warnings, details, and confirmations without color.</p>
+        </div>
+        <div class="component-grid">
+          <section class="specimen" aria-labelledby="callout-title">
+            <h3 id="callout-title">Notices &amp; callouts</h3>
+            <p class="guidance">
+              State what happened and what to do next. Use a stronger ink border
+              for blocking errors.
+            </p>
+            <div class="callout-stack">
+              <div class="callout">
+                <svg aria-hidden="true" viewBox="0 0 16 16">
+                  <circle cx="8" cy="8" r="5.5" />
+                  <path d="M8 7.5v3m0-5v.25" />
+                </svg>
+                <div>
+                  <strong>Note: Read-only environment</strong>
+                  <p>
+                    Environment variables are locked while a release is running.
+                  </p>
+                </div>
+              </div>
+
+              <div class="callout">
+                <svg aria-hidden="true" viewBox="0 0 16 16">
+                  <path d="M8 2.5 14 13H2L8 2.5Zm0 4v2.5m0 1.75v.25" />
+                </svg>
+                <div>
+                  <strong>Warning: Approaching quota</strong>
+                  <p>
+                    You have used 85% of your monthly bandwidth limit.
+                  </p>
+                </div>
+              </div>
+
+              <div class="callout strong" role="alert">
+                <svg aria-hidden="true" viewBox="0 0 16 16">
+                  <circle cx="8" cy="8" r="5.5" />
+                  <path d="m5.75 5.75 4.5 4.5m0-4.5-4.5 4.5" />
+                </svg>
+                <div>
+                  <strong>Error: Build failed</strong>
+                  <p>
+                    Fix the missing import in src/index.ts and push again.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="specimen" aria-labelledby="disclosure-title">
+            <h3 id="disclosure-title">Disclosure</h3>
+            <p class="guidance">
+              Use native details elements separated by 1px hairlines for
+              secondary explanations.
+            </p>
+            <div class="accordion">
+              <details open>
+                <summary>
+                  <span>How do I adopt this system in a project?</span>
+                  <svg aria-hidden="true" viewBox="0 0 16 16">
+                    <path d="m4.5 6.5 3.5 3.5 3.5-3.5" />
+                  </svg>
+                </summary>
+                <div class="accordion-body">
+                  Import tokens.css for the light and dark CSS variables, and
+                  optionally import components.css for ready-to-use controls.
+                </div>
+              </details>
+              <details>
+                <summary>
+                  <span>How does theme switching work?</span>
+                  <svg aria-hidden="true" viewBox="0 0 16 16">
+                    <path d="m4.5 6.5 3.5 3.5 3.5-3.5" />
+                  </svg>
+                </summary>
+                <div class="accordion-body">
+                  Set data-theme="dark" on the root html element. Every token
+                  and control updates automatically without changing class
+                  names.
+                </div>
+              </details>
+              <details>
+                <summary>
+                  <span>Are there any framework dependencies?</span>
+                  <svg aria-hidden="true" viewBox="0 0 16 16">
+                    <path d="m4.5 6.5 3.5 3.5 3.5-3.5" />
+                  </svg>
+                </summary>
+                <div class="accordion-body">
+                  No. The system is plain CSS custom properties, semantic HTML,
+                  and tiny progressive JavaScript patterns.
+                </div>
+              </details>
+            </div>
+          </section>
+
+          <section class="specimen" aria-labelledby="overlays-title">
+            <h3 id="overlays-title">Dialog &amp; toast</h3>
+            <p class="guidance">
+              Reserve modals for real decisions. Use inverted ink toasts for
+              short confirmations.
+            </p>
+            <div class="actions">
+              <button
+                class="button primary"
+                type="button"
+                id="open-dialog-btn"
+              >
+                Open confirmation dialog
+              </button>
+              <button
+                class="button outline"
+                type="button"
+                id="show-toast-btn"
+              >
+                Show toast notice
+              </button>
+            </div>
+            <p class="help-text" id="dialog-result" aria-live="polite">
+              No dialog action taken yet.
+            </p>
+          </section>
+
+          <section class="specimen" aria-labelledby="empty-title">
+            <h3 id="empty-title">Empty state</h3>
+            <p class="guidance">
+              Use a 1px dashed control border with one clear next action.
+            </p>
+            <div class="empty-state">
+              <svg aria-hidden="true" viewBox="0 0 16 16">
+                <rect x="2.5" y="3.5" width="11" height="9" rx="1.5" />
+                <path d="M2.5 6.5h11" />
+              </svg>
+              <strong>No items match these filters</strong>
+              <p>
+                Clear your active filters or adjust your search query to see
+                available records.
+              </p>
+              <button
+                class="button outline"
+                type="button"
+                id="reset-empty-btn"
+              >
+                Clear filters
+              </button>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="section-block" aria-labelledby="patterns-title">
+        <div class="section-heading">
+          <h2 id="patterns-title">Patterns</h2>
+          <p>
+            Composed application views built from the same five-step scale.
+            Example data only.
+          </p>
+        </div>
+        <div class="component-grid">
+          <section class="specimen specimen-wide" aria-labelledby="table-title">
+            <h3 id="table-title">Data table</h3>
+            <p class="guidance">
+              Hairline rows, tabular mono metrics, and plain status labels.
+            </p>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Service</th>
+                    <th scope="col">Region</th>
+                    <th scope="col">Latency</th>
+                    <th scope="col">Status</th>
+                    <th scope="col">Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <span class="row-title">api-gateway</span>
+                      <span class="row-meta">main · 4m ago</span>
+                    </td>
+                    <td>Frankfurt</td>
+                    <td class="metric-cell">42ms</td>
+                    <td>
+                      <span class="badge">
+                        <svg aria-hidden="true" viewBox="0 0 16 16">
+                          <path d="m3.5 8 3 3L12.5 5" /></svg
+                        >Ready
+                      </span>
+                    </td>
+                    <td>
+                      <button
+                        class="button outline sm"
+                        type="button"
+                        data-toast="Opened details for api-gateway."
+                      >
+                        Inspect
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <span class="row-title">worker-queue</span>
+                      <span class="row-meta">release/2.4 · 18m ago</span>
+                    </td>
+                    <td>Virginia</td>
+                    <td class="metric-cell">68ms</td>
+                    <td>
+                      <span class="badge">
+                        <svg aria-hidden="true" viewBox="0 0 16 16">
+                          <circle cx="8" cy="8" r="5.5" />
+                          <path d="M8 5v3l2 1" /></svg
+                        >Pending
+                      </span>
+                    </td>
+                    <td>
+                      <button
+                        class="button outline sm"
+                        type="button"
+                        data-toast="Viewing queue logs for worker-queue."
+                      >
+                        View logs
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <span class="row-title">docs-site</span>
+                      <span class="row-meta">pr/108 · 1h ago</span>
+                    </td>
+                    <td>Tokyo</td>
+                    <td class="metric-cell">115ms</td>
+                    <td>
+                      <span class="badge attention">
+                        <svg aria-hidden="true" viewBox="0 0 16 16">
+                          <path d="M8 2.5 14 13H2L8 2.5Zm0 4v2.5m0 1.75v.25" /></svg
+                        >Needs review
+                      </span>
+                    </td>
+                    <td>
+                      <button
+                        class="button outline sm"
+                        type="button"
+                        data-toast="Opened review checklist for docs-site."
+                      >
+                        Review
+                      </button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="specimen" aria-labelledby="settings-title">
+            <h3 id="settings-title">Settings rows</h3>
+            <p class="guidance">
+              Flat hairline rows with label and help on the left, and the
+              control on the right.
+            </p>
+            <div class="settings-list">
+              <div class="settings-row">
+                <div>
+                  <label for="retention-select">Log retention</label>
+                  <p>How long build and request logs remain searchable.</p>
+                </div>
+                <div class="select-wrap">
+                  <select id="retention-select">
+                    <option value="7">7 days</option>
+                    <option value="30" selected>30 days</option>
+                    <option value="90">90 days</option>
+                  </select>
+                  <svg aria-hidden="true" viewBox="0 0 16 16">
+                    <path d="m4.5 6.5 3.5 3.5 3.5-3.5" />
+                  </svg>
+                </div>
+              </div>
+              <div class="settings-row settings-row-switch">
+                <div>
+                  <strong id="settings-digest-label">Weekly digest</strong>
+                  <p>Send one short summary email every Monday morning.</p>
+                </div>
+                <button
+                  class="switch"
+                  type="button"
+                  role="switch"
+                  aria-checked="true"
+                  aria-labelledby="settings-digest-label"
+                ></button>
+              </div>
+            </div>
+          </section>
+
+          <section class="specimen" aria-labelledby="surface-title">
+            <h3 id="surface-title">Surface</h3>
+            <p class="guidance">
+              Use one tonal step and a hairline to group content. No shadow
+              needed.
+            </p>
+            <div class="surface-card">
+              <div>
+                <strong>web-app</strong>
+                <p>Production · Frankfurt</p>
+              </div>
+              <span class="badge"
+                ><svg aria-hidden="true" viewBox="0 0 16 16">
+                  <path d="m3.5 8 3 3L12.5 5" /></svg
+                >Ready</span
+              >
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <dialog
+      class="modal"
+      id="confirm-dialog"
+      tabindex="-1"
+      aria-labelledby="dialog-title"
+    >
+      <div class="modal-header">
+        <h3 id="dialog-title">Promote build to production?</h3>
+        <button
+          class="modal-close"
+          type="button"
+          id="dialog-close-x"
+          aria-label="Close dialog"
+        >
+          <svg aria-hidden="true" viewBox="0 0 16 16">
+            <path d="m4.5 4.5 7 7m0-7-7 7" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        This promotes <strong>api-gateway</strong> (example data) to live
+        traffic. No real deployment is triggered here.
+      </div>
+      <div class="modal-footer">
+        <button class="button outline" type="button" id="dialog-cancel">
+          Cancel
+        </button>
+        <button class="button primary" type="button" id="dialog-confirm">
+          Promote build
+        </button>
+      </div>
+    </dialog>
+
+    <div
+      class="toast"
+      id="live-toast"
+      role="status"
+      aria-live="polite"
+      hidden
+    >
+      <span id="toast-message">Changes saved.</span>
+      <button class="toast-close" type="button" id="toast-dismiss">
+        Dismiss
+      </button>
+    </div>
+
+    <footer class="frame footer">
+      <span>Monochrome DS · vercel-ds</span
+      ><a href="https://vercel.com/design.md">Vercel design reference</a>
+    </footer>
+  </body>
+</html>
